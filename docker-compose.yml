@@ -1,0 +1,12 @@
+version: '2.0'
+services:
+  mazavka:
+    image: jardamartan/mazavka:latest
+    container_name: mazavka-bot
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
